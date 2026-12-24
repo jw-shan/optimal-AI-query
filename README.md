@@ -1,4 +1,4 @@
-Implementation code for the paper "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference".
+Implementation code for the paper "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference" ([arXiv:2612.39758](https://arxiv.org/abs/2612.39758)).
 
 ## Simulation
 
