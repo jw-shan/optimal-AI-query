@@ -1,0 +1,6 @@
+*.Rproj.user
+*.RData
+*.Rhistory
+*.rmd
+*.bkp
+.DS_Store
